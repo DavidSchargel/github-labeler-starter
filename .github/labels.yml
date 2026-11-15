@@ -55,6 +55,18 @@
   description: "Other issues are taking priority"
   color: "#a2eeef"
 
+- name: "status: needs info"
+  description: "Waiting on reporter for more information"
+  color: "#d876e3"
+
+- name: "status: ready for agent"
+  description: "Fully specified, ready for an AFK agent"
+  color: "#006b75"
+
+- name: "status: ready for human"
+  description: "Requires human implementation"
+  color: "#006b75"
+
 - name: "type: bug"
   description: "Something isn't working"
   color: "#d73a4a"
