@@ -1,5 +1,11 @@
 # GitHub Labeler Starter Setup
 
+> [!WARNING]
+> **This project is now retired.**
+>
+> The new **v7** version of [crazy-max/ghaction-github-labeler](https://github.com/crazy-max/ghaction-github-labeler) is significantly better and should be used instead of this starter setup.
+
+## Original README
 This starter setup automates GitHub label management using the crazy-max [GitHub Labeler GitHub Action (v5+)](https://github.com/crazy-max/ghaction-github-labeler) that allows developers to manage and organize their GitHub labels. It GitHub Action to manage labels on GitHub (create/rename/update/delete) as code.
 
 It helps if you are working on a fresh repository or one where you did not change any of the initial labels but you can also use it on existing repositories.
